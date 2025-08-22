@@ -1,10 +1,13 @@
-# 👋 Hi, I'm Nihal Kumar Singh  
+## 👨‍💻 About Me  
 
-🎓 MCA Student at PSIT Kanpur | 💻 Passionate about Web Development & Software Engineering  
+Hi, I'm **Nihal Kumar Singh**, a passionate **Full Stack Web Developer** with a Master's degree (MCA) from **PSIT Kanpur**.  
+I enjoy building **responsive, dynamic, and user-friendly web applications** using modern web technologies.  
 
-## 🚀 About Me
-- 🔭 Currently working on **Full Stack Web Development Projects**  
-- 🌱 Learning **React, Django, and Advanced JavaScript**  
+- 🎓 MCA Graduate from **PSIT Kanpur**  
+- 💻 Skilled in **C, C++, Java, PHP, Python, Django, HTML, CSS, Bootstrap, JavaScript, MySQL, SQLite**  
+- 🌐 Experienced in developing **real-world web projects** like *Amrit Clinic Ayupeeth Website* and *Pal Samaj Community Website*  
+- 🚀 Always eager to learn and explore **new technologies** in Web Development & Software Engineering  
+
 - 💡 Interested in **Software Testing & Automation (Selenium)**  
 - 📧 Email: nihalkumarsingh89@gmail.com  
 - 💼 LinkedIn: [Nihal Kumar Singh](https://www.linkedin.com/in/nihal-kumar-singh-902030256)  
