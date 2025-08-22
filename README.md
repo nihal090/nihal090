@@ -19,6 +19,19 @@
 
 ---
 
+## 🚀 My Projects
+
+- [Dream Track](https://github.com/nihal090/Dream-Track)  
+  🎯 A Django-based project for task and dream tracking with authentication and database support.
+
+- [Amrit Clinic Ayupeeth Website](https://github.com/nihal090/Amrit-Clinic)  
+  🌿 A responsive and feature-rich website for an Ayurvedic clinic, built using **HTML, CSS (Bootstrap)** and **JavaScript**.
+
+- [Pal Samaj Community Website](https://github.com/nihal090/Pal-Samaj)  
+  👥 A community portal including **Matrimonial, News, and New Member sections**, designed with **Bootstrap & JavaScript**.
+
+---
+
 ## 📊 GitHub Stats
 ![Nihal's GitHub stats](https://github-readme-stats.vercel.app/api?username=nihal090&show_icons=true&theme=radical)  
 
