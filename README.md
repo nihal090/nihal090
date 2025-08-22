@@ -19,23 +19,25 @@
 
 ---
 
-## 🚀 My Projects
-
-- [Dream Track](https://github.com/nihal090/Dream-Track)  
-  🎯 A Django-based project for task and dream tracking with authentication and database support.
+## 🚀 My Projects  
 
 - [Amrit Clinic Ayupeeth Website](https://github.com/nihal090/Amrit-Clinic)  
-  🌿 A responsive and feature-rich website for an Ayurvedic clinic, built using **HTML, CSS (Bootstrap)** and **JavaScript**.
+  🌿 A responsive and feature-rich website for an Ayurvedic clinic, built using **HTML, CSS (Bootstrap)** and **JavaScript**.  
+  🔗 [Live Demo](https://amritclinicayupeeth.com)
 
 - [Pal Samaj Community Website](https://github.com/nihal090/Pal-Samaj)  
-  👥 A community portal including **Matrimonial, News, and New Member sections**, designed with **Bootstrap & JavaScript**.
+  👥 A community portal including **Matrimonial, News, and New Member sections**, designed with **Bootstrap, JavaScript & PHP**.  
+  🔗 [Live Demo](https://palkutumb.com)
 
 ---
 
-## 📊 GitHub Stats
-![Nihal's GitHub stats](https://github-readme-stats.vercel.app/api?username=nihal090&show_icons=true&theme=radical)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nihal090&layout=compact&theme=radical)  
+## 🛠️ Tech Stack  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)  
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  
 
 ---
 
